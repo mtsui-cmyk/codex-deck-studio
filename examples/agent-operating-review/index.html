@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent Operating Review</title>
+  <style>
+    :root {
+      --paper: #f7f2e8;
+      --ink: #171717;
+      --muted: #6f6a61;
+      --line: #d7cdbf;
+      --blue: #2157ff;
+      --green: #1f9d6a;
+      --red: #e24b35;
+      --yellow: #f4c542;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #111;
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow: hidden;
+    }
+    .deck {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      transition: transform 360ms ease;
+    }
+    .slide {
+      width: 100vw;
+      height: 100vh;
+      flex: 0 0 100vw;
+      background:
+        linear-gradient(90deg, rgba(23,23,23,.055) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(23,23,23,.055) 1px, transparent 1px),
+        var(--paper);
+      background-size: 48px 48px;
+      padding: 56px;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 32px;
+      position: relative;
+    }
+    .chrome {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 14px;
+    }
+    h1, h2, h3, p { margin: 0; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(64px, 8vw, 128px);
+      line-height: .9;
+      max-width: 980px;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(44px, 5vw, 84px);
+      line-height: .95;
+      max-width: 1040px;
+    }
+    h3 {
+      font-size: 22px;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+    .lead {
+      font-size: clamp(22px, 2.3vw, 36px);
+      line-height: 1.18;
+      max-width: 880px;
+      color: #2d2a25;
+    }
+    .grid-3, .grid-4, .split {
+      display: grid;
+      gap: 18px;
+      align-self: center;
+    }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .split { grid-template-columns: 1.1fr .9fr; }
+    .card {
+      border: 1px solid var(--ink);
+      background: rgba(247,242,232,.82);
+      padding: 22px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card strong {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 58px;
+      line-height: .9;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.35;
+    }
+    .tag {
+      display: inline-flex;
+      width: max-content;
+      border: 1px solid var(--ink);
+      padding: 8px 12px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      background: var(--yellow);
+    }
+    .bar {
+      height: 22px;
+      background: var(--blue);
+      margin-top: 16px;
+    }
+    .bar.green { background: var(--green); width: 72%; }
+    .bar.red { background: var(--red); width: 46%; }
+    .bar.yellow { background: var(--yellow); width: 84%; border: 1px solid var(--ink); }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+    }
+    .statement {
+      align-self: center;
+      border-left: 18px solid var(--blue);
+      padding-left: 30px;
+    }
+    .statement p { margin-top: 24px; }
+    @media (max-width: 760px) {
+      .slide { padding: 28px; }
+      .grid-3, .grid-4, .split { grid-template-columns: 1fr; overflow: auto; align-self: stretch; }
+      .card { min-height: 160px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="deck" id="deck">
+    <section class="slide">
+      <div class="chrome"><span>Codex Deck Studio</span><span>Boardroom Mode</span></div>
+      <div class="statement">
+        <h1>Agent Operating Review</h1>
+        <p class="lead">A sample deck showing the skill's own mode: brief first, route second, template third.</p>
+      </div>
+      <div class="footer"><span>Original showcase, not upstream demo copy</span><span>01 / 06</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="chrome"><span>Signal Map</span><span>What Changed</span></div>
+      <div class="grid-3">
+        <div class="card"><span class="tag">Input</span><strong>messy</strong><p>Notes, reports, screenshots, raw articles, and partial ideas arrive with uneven structure.</p></div>
+        <div class="card"><span class="tag">Work</span><strong>route</strong><p>The skill chooses deck mode and visual system before writing slides.</p></div>
+        <div class="card"><span class="tag">Output</span><strong>ready</strong><p>A browser-ready HTML deck with one visual grammar and local validation.</p></div>
+      </div>
+      <div class="footer"><span>Three-part operating lens</span><span>02 / 06</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="chrome"><span>Decision Frame</span><span>Modes Before Templates</span></div>
+      <div class="split">
+        <h2>Templates are chosen after the story has a job.</h2>
+        <div class="card">
+          <h3>Routing Logic</h3>
+          <p>Boardroom, studio, research, launch, workshop, and manifesto decks each use different density, rhythm, and visual pressure.</p>
+          <div class="bar yellow"></div>
+        </div>
+      </div>
+      <div class="footer"><span>Prevents decorative template picking</span><span>03 / 06</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="chrome"><span>Template Pool</span><span>One System Per Deck</span></div>
+      <div class="grid-4">
+        <div class="card"><h3>Editorial Ink</h3><p>Reflective narrative and image-rich talks.</p><div class="bar"></div></div>
+        <div class="card"><h3>Swiss System</h3><p>Product analysis, methods, metrics, operating models.</p><div class="bar green"></div></div>
+        <div class="card"><h3>Mood Library</h3><p>Thirty-two templates for narrower visual taste.</p><div class="bar red"></div></div>
+        <div class="card"><h3>Extensions</h3><p>New layouts are drawn inside the selected system.</p><div class="bar yellow"></div></div>
+      </div>
+      <div class="footer"><span>No cross-template slide mixing</span><span>04 / 06</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="chrome"><span>Quality Loop</span><span>Before Delivery</span></div>
+      <div class="statement">
+        <h2>Every deck gets checked for unresolved placeholders, missing assets, navigation, and visual consistency.</h2>
+        <p class="lead">The goal is a file the user can open, inspect, and present, not a pile of generated markup.</p>
+      </div>
+      <div class="footer"><span>Validation is part of the workflow</span><span>05 / 06</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="chrome"><span>Close</span><span>Skill Positioning</span></div>
+      <div class="split">
+        <h2>A deck studio skill built around judgment, not just template filling.</h2>
+        <div class="card">
+          <span class="tag">Final Output</span>
+          <p>Brief -> narrative -> visual routing -> HTML deck -> browser check.</p>
+        </div>
+      </div>
+      <div class="footer"><span>Codex Deck Studio</span><span>06 / 06</span></div>
+    </section>
+  </main>
+
+  <script>
+    const deck = document.getElementById("deck");
+    const slides = [...document.querySelectorAll(".slide")];
+    let index = 0;
+    function render() {
+      index = Math.max(0, Math.min(index, slides.length - 1));
+      deck.style.transform = `translateX(${-index * 100}vw)`;
+    }
+    window.addEventListener("keydown", (event) => {
+      if (["ArrowRight", " ", "PageDown"].includes(event.key)) {
+        index += 1;
+        render();
+      }
+      if (["ArrowLeft", "PageUp"].includes(event.key)) {
+        index -= 1;
+        render();
+      }
+      if (event.key === "Home") {
+        index = 0;
+        render();
+      }
+      if (event.key === "End") {
+        index = slides.length - 1;
+        render();
+      }
+    });
+  </script>
+</body>
+</html>
+

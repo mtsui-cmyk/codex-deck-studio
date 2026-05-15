@@ -1,0 +1,4 @@
+display_name: Codex Deck Studio
+short_description: Build polished HTML presentation decks from briefs, notes, articles, and reports.
+default_prompt: Turn my material into a browser-ready HTML presentation deck. Ask only for missing audience, occasion, mood, and length details, then pick a visual system, build the deck, preview it, and return the final file path.
+
