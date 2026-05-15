@@ -1,14 +1,8 @@
-# Third Party Notices
+# Notices
 
-This skill includes and adapts assets from these MIT-licensed projects.
+This repository contains MIT-licensed material requiring the following notices.
 
-## guizang-ppt-skill
-
-Source: https://github.com/op7418/guizang-ppt-skill
-
-MIT License
-
-Copyright (c) 2026 op7418 (歸藏)
+Copyright (c) 2026 op7418
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,12 +13,6 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
-
-## beautiful-html-templates
-
-Source: https://github.com/943482988/beautiful-html-templates
-
-MIT License
 
 Copyright (c) 2026 Zara Zhang
 
