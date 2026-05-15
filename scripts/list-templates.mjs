@@ -5,16 +5,16 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
-const indexPath = path.join(root, "assets", "beautiful-html-templates", "index.json");
+const indexPath = path.join(root, "assets", "mood-library", "index.json");
 
 const systems = [
   {
-    slug: "guizang/editorial-ink",
+    slug: "studio/editorial-ink",
     name: "Editorial Ink",
     best_for: "Narrative talks, creator essays, reflective keynotes, image-rich opinion decks",
   },
   {
-    slug: "guizang/swiss-system",
+    slug: "studio/swiss-system",
     name: "Swiss System",
     best_for: "Product strategy, analysis, methods, operating models, metrics-heavy decks",
   },
@@ -24,7 +24,7 @@ let beautiful = [];
 if (fs.existsSync(indexPath)) {
   const index = JSON.parse(fs.readFileSync(indexPath, "utf8"));
   beautiful = (index.templates || []).map((template) => ({
-    slug: `beautiful/${template.slug}`,
+    slug: `mood/${template.slug}`,
     name: template.name,
     best_for: template.best_for,
     mood: template.mood,
@@ -35,4 +35,3 @@ if (fs.existsSync(indexPath)) {
 }
 
 console.log(JSON.stringify([...systems, ...beautiful], null, 2));
-

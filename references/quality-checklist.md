@@ -7,7 +7,7 @@ Use this before delivery.
 - The deck has a clear narrative spine.
 - Each slide makes one point.
 - Headlines are specific, not generic labels.
-- No upstream demo topic, placeholder, lorem ipsum, or `[必填]` remains.
+- No demo topic, placeholder, lorem ipsum, or `[必填]` remains.
 - Numbers, dates, names, and source notes are credible or clearly marked as draft.
 
 ## Visual
@@ -25,4 +25,3 @@ Use this before delivery.
 - Page count or progress indicators are updated.
 - Local asset paths resolve.
 - Browser preview has been checked.
-

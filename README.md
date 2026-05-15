@@ -16,7 +16,7 @@ Codex Deck Studio is a Codex skill for making browser-ready HTML presentation de
 
 ![Quiet Market Notes example](./examples/soft-editorial-demo/screenshot.png)
 
-It combines two MIT-licensed template sources with a new operating layer:
+The skill is built around a practical deck-production workflow:
 
 - narrative planning before visual selection;
 - deck-mode routing for boardroom, studio, research, launch, workshop, and manifesto decks;
@@ -42,4 +42,4 @@ Use codex-deck-studio to turn this article into a 10-slide product strategy deck
 
 The skill is organized as a deck studio workflow, not a passive template pack. Codex first chooses a deck mode, then routes to one visual system, builds the deck, and verifies that the HTML opens cleanly.
 
-For public examples, avoid reusing upstream demo copy. Use an original story such as "Agent Operating Review" to show the workflow and visual range.
+The included examples use original demo topics to show the workflow and visual range.

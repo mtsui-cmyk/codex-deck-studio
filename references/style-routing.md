@@ -4,9 +4,9 @@ Pick one visual system. A deck may show preview candidates from multiple systems
 
 ## Guizang Systems
 
-### `guizang/editorial-ink`
+### `studio/editorial-ink`
 
-Source asset: `assets/guizang/assets/template.html`
+Source asset: `assets/editorial-systems/assets/template.html`
 
 Use for:
 
@@ -20,9 +20,9 @@ Avoid for:
 - dense metric tables;
 - compliance-heavy reporting.
 
-### `guizang/swiss-system`
+### `studio/swiss-system`
 
-Source asset: `assets/guizang/assets/template-swiss.html`
+Source asset: `assets/editorial-systems/assets/template-swiss.html`
 
 Use for:
 
@@ -38,7 +38,7 @@ Avoid for:
 
 ## Beautiful Template Library
 
-Source index: `assets/beautiful-html-templates/index.json`
+Source index: `assets/mood-library/index.json`
 
 Use these templates when the requested mood is narrower than the two Guizang systems. Match on `mood`, `tone`, `best_for`, `density`, and `formality`.
 
@@ -62,4 +62,3 @@ When uncertain, propose three title-slide previews:
 3. wildcard that reframes the brief.
 
 Do not ask the user to judge by template names alone. Build real title-slide previews with the user's topic, subtitle, and date.
-

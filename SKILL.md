@@ -50,9 +50,9 @@ For routing rules, read `references/style-routing.md`.
 
 The short version:
 
-- Use `guizang/editorial-ink` for narrative talks, personal essays, reflective keynotes, and image-rich opinion decks.
-- Use `guizang/swiss-system` for product analysis, methods, operating models, metrics, and fact-heavy decks.
-- Use `beautiful/*` when the user wants a very specific mood, such as pixel, zine, poster, monochrome, soft editorial, corporate blue, retro desktop, or playful pastel.
+- Use `studio/editorial-ink` for narrative talks, personal essays, reflective keynotes, and image-rich opinion decks.
+- Use `studio/swiss-system` for product analysis, methods, operating models, metrics, and fact-heavy decks.
+- Use `mood/*` when the user wants a very specific mood, such as pixel, zine, poster, monochrome, soft editorial, corporate blue, retro desktop, or playful pastel.
 
 Never mix slide layouts from multiple visual systems in one final deck. You may show alternative title-slide previews from different systems, then build the full deck in one selected system.
 
@@ -67,24 +67,24 @@ Create output in the user's workspace, normally:
 
 For Guizang systems, copy the relevant seed template:
 
-- `assets/guizang/assets/template.html`
-- `assets/guizang/assets/template-swiss.html`
+- `assets/editorial-systems/assets/template.html`
+- `assets/editorial-systems/assets/template-swiss.html`
 
 For Beautiful systems, copy the chosen folder from:
 
-- `assets/beautiful-html-templates/templates/<slug>/`
+- `assets/mood-library/templates/<slug>/`
 
 Then replace demo content with the user's actual content. Preserve the selected system's fonts, palette, spacing, decorative vocabulary, runtime, and navigation behavior.
 
 ### 5. Differentiate The Output
 
-When building public-facing demos or GitHub examples, do not reuse upstream demo topics, exact titles, screenshots, or narrative beats. Create a new example theme, new copy, and new information architecture.
+When building public-facing demos or GitHub examples, use original topics, titles, screenshots, and narrative beats. Create a new example theme, new copy, and new information architecture.
 
 Preferred showcase pattern for this skill:
 
 - Topic: "Agent Operating Review" or another original operational story.
 - Structure: brief -> signal map -> decision frame -> workflow -> risks -> closing.
-- Visual identity: "deck studio" language, not "Guizang PPT" or "beautiful templates" language.
+- Visual identity: "deck studio" language and original example material.
 
 ### 6. Verify
 
@@ -97,7 +97,7 @@ node <SKILL_ROOT>/scripts/validate-html-deck.mjs <path-to-index.html>
 For Swiss decks, also run:
 
 ```bash
-node <SKILL_ROOT>/assets/guizang/scripts/validate-swiss-deck.mjs <path-to-index.html>
+node <SKILL_ROOT>/assets/editorial-systems/scripts/validate-swiss-deck.mjs <path-to-index.html>
 ```
 
 Open the final file in a browser or use browser automation when available. Check that:
@@ -112,4 +112,3 @@ Open the final file in a browser or use browser automation when available. Check
 ## Output Contract
 
 Return the absolute path to the final `index.html`, the selected visual system, and any caveats. Keep the explanation short; the deck is the deliverable.
-
