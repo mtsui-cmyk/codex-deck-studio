@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Signal Arcade Brief</title>
+  <style>
+    :root { --bg:#090b24; --grid:#1b2c66; --cyan:#35f2ff; --pink:#ff3df2; --lime:#c8ff3d; --ink:#f8fbff; }
+    * { box-sizing:border-box; }
+    body { margin:0; overflow:hidden; background:var(--bg); color:var(--ink); font-family:"Courier New", ui-monospace, monospace; }
+    .slide { width:100vw; height:100vh; padding:54px; display:grid; grid-template-rows:auto 1fr auto; background:
+      linear-gradient(90deg, rgba(53,242,255,.16) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(53,242,255,.16) 1px, transparent 1px),
+      radial-gradient(circle at 80% 20%, rgba(255,61,242,.32), transparent 28%),
+      var(--bg); background-size:34px 34px,34px 34px,100% 100%; }
+    .chrome,.foot { display:flex; justify-content:space-between; color:var(--cyan); text-transform:uppercase; letter-spacing:.12em; font-size:14px; }
+    .hero { align-self:center; display:grid; grid-template-columns:1.1fr .9fr; gap:34px; align-items:center; }
+    h1 { margin:0; font-size:clamp(54px,7vw,118px); line-height:.9; text-transform:uppercase; text-shadow:6px 6px 0 var(--pink); }
+    p { margin:22px 0 0; max-width:760px; font-size:24px; line-height:1.35; color:#dbe9ff; }
+    .panel { border:3px solid var(--cyan); box-shadow:10px 10px 0 var(--pink); padding:28px; background:rgba(9,11,36,.76); }
+    .metric { display:grid; grid-template-columns:1fr auto; gap:18px; border-bottom:1px solid var(--grid); padding:18px 0; font-size:20px; }
+    .metric b { color:var(--lime); font-size:30px; }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <div class="chrome"><span>Codex Deck Studio</span><span>Retro Signal</span></div>
+    <div class="hero">
+      <div>
+        <h1>Signal Arcade Brief</h1>
+        <p>A neon, developer-culture direction for launch decks, game tools, hackathons, and technical demos that should feel fast and memorable.</p>
+      </div>
+      <div class="panel">
+        <div class="metric"><span>Mode</span><b>launch</b></div>
+        <div class="metric"><span>Density</span><b>mid</b></div>
+        <div class="metric"><span>Energy</span><b>high</b></div>
+      </div>
+    </div>
+    <div class="foot"><span>Different style preview</span><span>01 / 01</span></div>
+  </section>
+</body>
+</html>
+

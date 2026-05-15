@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiet Market Notes</title>
+  <style>
+    :root { --paper:#f2eedf; --ink:#2a241b; --sage:#9caf92; --rose:#d99ab8; --lemon:#d6dd63; --line:#d8ccb9; }
+    * { box-sizing:border-box; }
+    body { margin:0; overflow:hidden; background:var(--paper); color:var(--ink); font-family:Work Sans, ui-sans-serif, system-ui, sans-serif; }
+    .slide { width:100vw; height:100vh; padding:58px; display:grid; grid-template-rows:auto 1fr auto; background:
+      linear-gradient(120deg, rgba(217,154,184,.2), transparent 34%),
+      linear-gradient(300deg, rgba(156,175,146,.25), transparent 38%),
+      var(--paper); }
+    .chrome,.foot { display:flex; justify-content:space-between; border-bottom:1px solid var(--line); padding-bottom:14px; color:#7a6d5c; font-size:13px; letter-spacing:.08em; text-transform:uppercase; }
+    .foot { border-top:1px solid var(--line); border-bottom:0; padding-top:14px; padding-bottom:0; }
+    .spread { align-self:center; display:grid; grid-template-columns:.85fr 1.15fr; gap:56px; align-items:end; }
+    .note { min-height:440px; background:#fffaf0; border:1px solid var(--line); padding:32px; box-shadow:0 24px 70px rgba(42,36,27,.12); }
+    .kicker { display:inline-block; background:var(--lemon); padding:8px 12px; font-size:12px; text-transform:uppercase; letter-spacing:.1em; }
+    h1 { margin:22px 0 0; font-family:Georgia, "Times New Roman", serif; font-size:clamp(58px,7vw,112px); line-height:.92; font-weight:500; }
+    p { margin:18px 0 0; font-size:23px; line-height:1.42; color:#5d5346; }
+    .quote { font-family:Georgia, "Times New Roman", serif; font-size:42px; line-height:1.1; border-left:12px solid var(--rose); padding-left:24px; }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <div class="chrome"><span>Codex Deck Studio</span><span>Soft Editorial</span></div>
+    <div class="spread">
+      <div class="note">
+        <span class="kicker">Research Mode</span>
+        <h1>Quiet Market Notes</h1>
+        <p>A calm editorial direction for research synthesis, founder essays, advisory memos, and reflective strategy decks.</p>
+      </div>
+      <div class="quote">The slide should feel like a considered argument, not a decorated document.</div>
+    </div>
+    <div class="foot"><span>Different style preview</span><span>01 / 01</span></div>
+  </section>
+</body>
+</html>
+

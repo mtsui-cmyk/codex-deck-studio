@@ -2,7 +2,19 @@
 
 Codex Deck Studio is a Codex skill for making browser-ready HTML presentation decks from briefs, articles, notes, reports, and raw ideas.
 
+## Style Range
+
+### Boardroom Grid
+
 ![Agent Operating Review example](./examples/agent-operating-review/screenshot.png)
+
+### Retro Signal
+
+![Signal Arcade Brief example](./examples/retro-signal-demo/screenshot.png)
+
+### Soft Editorial
+
+![Quiet Market Notes example](./examples/soft-editorial-demo/screenshot.png)
 
 It combines two MIT-licensed template sources with a new operating layer:
 
